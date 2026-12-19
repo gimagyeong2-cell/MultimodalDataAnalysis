@@ -1,0 +1,23 @@
+{
+  "model": "facebook/dinov2-base",
+  "feature": "CLS",
+  "crop": 224,
+  "train": 7200,
+  "validation": 2324,
+  "C": 0.001,
+  "text_weights": [
+    0.5,
+    0.5
+  ],
+  "C_grid": [
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1
+  ],
+  "seed": 42,
+  "paired_bootstrap": 1000
+}
