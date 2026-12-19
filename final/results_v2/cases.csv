@@ -1,0 +1,41 @@
+length,fusion,kind,article_id,true,text_only,image_text
+8,standardized,improved,bf2dd20b-db7d-5668-af73-747acc00e4f2,Art & Design,Global Business,Art & Design
+8,standardized,improved,71052601-e8b9-5bda-ab98-cb8c42cab6ae,Theater,Television,Theater
+8,standardized,improved,9e2250e2-2d0c-5e00-b0b7-05f3b8f7f3eb,Dance,Books,Dance
+8,standardized,improved,18604abf-be3b-516b-b980-a2fb6b987381,Travel,Style,Travel
+8,standardized,improved,6fa7ea7d-23c4-5aa8-a93a-cc001f196a50,Food,Technology,Food
+8,standardized,worsened,f9ebfc82-85b4-5e79-a2d4-9684b7772c01,Opinion,Opinion,Well
+8,standardized,worsened,1a0dc483-cd0f-59e9-822c-4e3a0998d2e7,Theater,Theater,Art & Design
+8,standardized,worsened,87b4f9dc-41ee-54b5-925c-e5e99ff4917c,Science,Science,Media
+8,standardized,worsened,c7d37c24-4856-5496-bf80-4f19e86fad64,Your Money,Your Money,Travel
+8,standardized,worsened,c1287bad-1592-5e1b-97d1-66566812efe9,Real Estate,Real Estate,Dance
+8,late,improved,79a7b766-d926-54e9-a50e-be4c58bb0590,Science,Media,Science
+8,late,improved,d0da85e9-846e-5270-9ed4-1cb548fa5228,Automobiles,Economy,Automobiles
+8,late,improved,6f1bbb06-2cbb-5eb3-8eab-bbd628c09ad7,Fashion & Style,Global Business,Fashion & Style
+8,late,improved,534cc51c-9b50-5317-a2f0-fabeab57fd03,Television,Dance,Television
+8,late,improved,29f3fe40-b029-5e6b-9c59-c881ffaefb50,Sports,Real Estate,Sports
+8,late,worsened,8bb4a303-84d5-50c0-ab6f-d5eb30687266,Theater,Theater,Movies
+8,late,worsened,364b226e-a1ed-5dd8-a34e-fc256dc8e2ce,Technology,Technology,Media
+8,late,worsened,7497b04d-7098-5c95-9bf8-7952064c3a94,Science,Science,Health
+8,late,worsened,7437e175-5435-51a2-8f72-0a66b45b98a0,Your Money,Your Money,Real Estate
+8,late,worsened,c87aff81-24a0-5fa7-884b-6ba3932c9c26,Style,Style,Books
+32,standardized,improved,25795eff-c0db-5eef-8627-e134dfd3c94d,Dance,Well,Dance
+32,standardized,improved,cb0aa9eb-1190-5249-b4b4-d33893c7446c,Fashion & Style,Your Money,Fashion & Style
+32,standardized,improved,c3efb418-37b9-57ff-882e-2a0cd382bb13,Automobiles,Well,Automobiles
+32,standardized,improved,3f00de24-2043-5264-a0e4-60a348576166,Dance,Food,Dance
+32,standardized,improved,8e923ad4-1752-5f3b-873b-8366b12379ca,Books,Automobiles,Books
+32,standardized,worsened,e46ed1c0-2691-5e06-aaef-6d2668340c10,Technology,Technology,Economy
+32,standardized,worsened,ce0a62f2-0715-5e1e-9553-dca9423a0da7,Theater,Theater,Books
+32,standardized,worsened,7f6e4c76-6f3c-5c4c-ab39-05f335dc14e2,Opinion,Opinion,Economy
+32,standardized,worsened,f1bbf59e-c657-5e43-a0ea-bf2bb5770876,Well,Well,Books
+32,standardized,worsened,b2b4031b-5be6-50e8-8f90-5d835f90e3a0,Food,Food,Real Estate
+32,late,improved,0ec5f4de-6ff7-551c-a9ae-94c2312e06f6,Sports,Global Business,Sports
+32,late,improved,76b274e9-e19f-5add-9b0e-62dbd596facc,Travel,Health,Travel
+32,late,improved,880c66dc-44d8-5117-8b39-3b04b2aa2faa,Science,Travel,Science
+32,late,improved,a5fc5650-5197-5494-8905-a622742f712d,Television,Theater,Television
+32,late,improved,25b6e3bf-ff4e-5f74-a8a0-70b819fef34d,Food,Books,Food
+32,late,worsened,c414058a-c6fa-52d7-a731-8b957437aec0,Travel,Travel,Food
+32,late,worsened,ff198a2e-d18d-5ad0-810a-e49cfbe75a86,Opinion,Opinion,Books
+32,late,worsened,52a30b15-3e65-5965-8752-790b8526fd7f,Food,Food,Well
+32,late,worsened,55cb8718-c030-50f7-a118-6d9b20299b7c,Your Money,Your Money,Economy
+32,late,worsened,c3c712f1-73fe-5fb9-b489-06f1608768e5,Global Business,Global Business,Food

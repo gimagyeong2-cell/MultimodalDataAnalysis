@@ -1,0 +1,73 @@
+label,split,target,available,selected,shortfall,legacy_selected_retained
+Art & Design,train,300,1723,300,0,74
+Automobiles,train,300,822,300,0,38
+Books,train,300,1750,300,0,74
+Dance,train,300,1129,300,0,43
+Economy,train,300,1259,300,0,54
+Education,train,300,547,300,0,24
+Fashion & Style,train,300,1603,300,0,64
+Food,train,300,924,300,0,36
+Global Business,train,300,849,300,0,36
+Health,train,300,1948,300,0,79
+Media,train,300,1536,300,0,69
+Movies,train,300,942,300,0,42
+Music,train,300,1687,300,0,66
+Opinion,train,300,1806,300,0,79
+Real Estate,train,300,1916,300,0,81
+Science,train,300,1611,300,0,63
+Sports,train,300,2017,300,0,84
+Style,train,300,1761,300,0,70
+Technology,train,300,1577,300,0,65
+Television,train,300,1443,300,0,56
+Theater,train,300,1431,300,0,63
+Travel,train,300,1593,300,0,66
+Well,train,300,394,300,0,13
+Your Money,train,300,964,300,0,39
+Art & Design,val,100,171,100,0,16
+Automobiles,val,100,117,100,0,9
+Books,val,100,202,100,0,17
+Dance,val,100,135,100,0,11
+Economy,val,100,155,100,0,14
+Education,val,100,66,66,34,6
+Fashion & Style,val,100,200,100,0,12
+Food,val,100,109,100,0,12
+Global Business,val,100,109,100,0,8
+Health,val,100,218,100,0,17
+Media,val,100,194,100,0,10
+Movies,val,100,130,100,0,8
+Music,val,100,198,100,0,18
+Opinion,val,100,212,100,0,18
+Real Estate,val,100,233,100,0,21
+Science,val,100,212,100,0,16
+Sports,val,100,267,100,0,22
+Style,val,100,234,100,0,21
+Technology,val,100,206,100,0,18
+Television,val,100,176,100,0,15
+Theater,val,100,177,100,0,15
+Travel,val,100,195,100,0,12
+Well,val,100,58,58,42,5
+Your Money,val,100,102,100,0,9
+Art & Design,test,100,234,100,0,23
+Automobiles,test,100,82,82,18,8
+Books,test,100,230,100,0,20
+Dance,test,100,169,100,0,16
+Economy,test,100,166,100,0,14
+Education,test,100,62,62,38,4
+Fashion & Style,test,100,215,100,0,16
+Food,test,100,113,100,0,9
+Global Business,test,100,88,88,12,4
+Health,test,100,245,100,0,23
+Media,test,100,198,100,0,20
+Movies,test,100,109,100,0,13
+Music,test,100,189,100,0,16
+Opinion,test,100,211,100,0,18
+Real Estate,test,100,245,100,0,20
+Science,test,100,210,100,0,22
+Sports,test,100,238,100,0,21
+Style,test,100,214,100,0,18
+Technology,test,100,217,100,0,17
+Television,test,100,175,100,0,16
+Theater,test,100,196,100,0,13
+Travel,test,100,191,100,0,19
+Well,test,100,56,56,44,5
+Your Money,test,100,122,100,0,10

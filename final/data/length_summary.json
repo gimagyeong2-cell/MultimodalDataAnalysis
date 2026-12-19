@@ -1,0 +1,23 @@
+{
+  "train": {
+    "all_n": 48988,
+    "raw_median": 1047.0,
+    "clean_median": 1043.0,
+    "mean_removed_fraction": 0.003229838906629702,
+    "eligible_n": 33232
+  },
+  "val": {
+    "all_n": 6123,
+    "raw_median": 1033,
+    "clean_median": 1030,
+    "mean_removed_fraction": 0.002810386650548355,
+    "eligible_n": 4076
+  },
+  "test": {
+    "all_n": 6124,
+    "raw_median": 1052.5,
+    "clean_median": 1048.0,
+    "mean_removed_fraction": 0.0028066205101694914,
+    "eligible_n": 4175
+  }
+}

@@ -1,0 +1,3 @@
+split,denominator,before_matches,after_matches,before_percent,after_percent
+train,48734,2522,177,5.175031805310461,0.36319612590799033
+val,6095,287,21,4.708777686628384,0.3445447087776866

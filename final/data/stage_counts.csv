@@ -1,0 +1,16 @@
+split,stage,remaining,removed_this_stage
+train,原本,48988,0
+train,missing_body_label_or_empty_after_cleaning,48969,19
+train,invalid_image,48969,0
+train,cleaned_tokens_below_512,33566,15403
+train,existing_global_duplicate_policy,33232,334
+val,原本,6123,0
+val,missing_body_label_or_empty_after_cleaning,6122,1
+val,invalid_image,6122,0
+val,cleaned_tokens_below_512,4128,1994
+val,existing_global_duplicate_policy,4076,52
+test,原本,6124,0
+test,missing_body_label_or_empty_after_cleaning,6123,1
+test,invalid_image,6123,0
+test,cleaned_tokens_below_512,4233,1890
+test,existing_global_duplicate_policy,4175,58
